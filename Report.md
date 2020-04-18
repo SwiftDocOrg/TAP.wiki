@@ -28,11 +28,13 @@ public init(results: [Result<Outcome, BailOut>])
 
 ### `version`
 
-From the [TAP v13 specification](https://testanything.org/tap-version-13-specification.html):
+The TAP version number.
 
 ``` swift
 let version: Int
 ```
+
+From the [TAP v13 specification](https://testanything.org/tap-version-13-specification.html):
 
 > ### The version
 > 
