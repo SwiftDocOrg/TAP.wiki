@@ -4,6 +4,8 @@
 <dt><code>canImport(XCTest)</code></dt>
 <dd>
 
+A custom test reporter that conforms to `XCTestObservation`.
+
 ``` swift
 public class XCTestTAPObserver: NSObject
 ```

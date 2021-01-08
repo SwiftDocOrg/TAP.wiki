@@ -6,9 +6,13 @@
     An error that can be thrown from a test to reinterpret its outcome.
   - [Outcome](./Outcome):
     The outcome of running a test.
-  - [Reporter](./Reporter)
-  - [TAP](./TAP)
-  - [XCTestTAPObserver](./XCTestTAPObserver)
+  - [Reporter](./Reporter):
+    A class that reports the progress and outcomes of tests
+    according to the Test Anything Protocol (TAP).
+  - [TAP](./TAP):
+    A top-level namespace for the Test Anything Protocol (TAP).
+  - [XCTestTAPObserver](./XCTestTAPObserver):
+    A custom test reporter that conforms to `XCTestObservation`.
 
 # Global Typealiases
 

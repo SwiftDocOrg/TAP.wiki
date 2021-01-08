@@ -1,5 +1,7 @@
 # TAP
 
+A top-level namespace for the Test Anything Protocol (TAP).
+
 ``` swift
 public enum TAP
 ```
