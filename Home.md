@@ -1,18 +1,25 @@
 # Types
 
-  - [BailOut](BailOut)
-  - [Directive](Directive)
-  - [Outcome](Outcome)
-  - [Report](Report)
+  - [BailOut](./BailOut):
+    An error that can be thrown from a test to stop the execution of further tests.
+  - [Directive](./Directive):
+    An error that can be thrown from a test to reinterpret its outcome.
+  - [Outcome](./Outcome):
+    The outcome of running a test.
+  - [Reporter](./Reporter)
+  - [TAP](./TAP)
+  - [XCTestTAPObserver](./XCTestTAPObserver)
 
-# Globals
+# Global Typealiases
 
-## Typealiases
+  - [Test](./Test):
+    A test that produces an outcome.
 
-  - [Test](Test)
+# Global Functions
 
-## Functions
-
-  - [TAP(\_:​)](TAP\(_:\))
-  - [test(\_:​)](test\(_:\))
-  - [test(\_:​\_:​file:​line:​column:​)](test\(_:_:file:line:column:\))
+  - [test(*:​*:​file:​line:​)](./test\(_:_:file:line:\)):
+    Creates a test from an expression that returns a Boolean value.
+  - [test(*:​*:​file:​line:​)](./test\(_:_:file:line:\)):
+    Creates a test from a closure that returns a Boolean value.
+  - [test(\_:​)](./test\(_:\)):
+    Creates a test from a closure that produces an outcome.

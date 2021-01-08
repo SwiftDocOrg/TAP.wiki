@@ -69,7 +69,7 @@ From the [TAP v13 specification](https://testanything.org/tap-version-13-specifi
 ### `metadata`
 
 Additional information about a test,
-such as its source location (file / line / column)
+such as its source location (file / line)
 or the actual and expected results.
 
 ``` swift
